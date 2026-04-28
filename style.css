@@ -1,0 +1,39 @@
+body{
+  font-family: sans-serif;
+  margin: 0;
+}
+
+header{
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    margin: 0;
+}
+
+.navi{
+    text-decoration: none;
+    color: #660000;
+    padding: 10px;
+    background-color: #3c3d80;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.navi:hover{
+    background-color: white;
+}
+/*Зроби цей сайт красивим 😉*/
+main{
+    background: linear-gradient(0deg, #570f0f 0%, #150f0f 100%);
+    color: white;
+    padding: 20px;
+}
+
+.Вступ{
+    padding: 20px;
+   background: linear-gradient(0deg, #091049 0%, #450d0d 92%, #450d0d 99%);
+   border-radius: 20px;
+    
+}
